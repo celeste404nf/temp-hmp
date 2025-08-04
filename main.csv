@@ -2,10 +2,10 @@ Room No.,Main Guest,No. of Adults,No. of Children,Suite,Breakfast Included,Dinne
 G1,NIL,0,0.0,Regular,No,No,0,No,0
 G2,NIL,0,0.0,Regular,No,No,0,No,0
 G3,NIL,0,0.0,Regular,No,No,0,No,0
-G4,NIL,0,No,Premium,No,No,0,No,0
+G4,NIL,0,0.0,Premium,No,No,0,No,0
 G5,NIL,0,0.0,Premium,No,No,0,No,0
 G6,NIL,0,0.0,Premium,No,No,0,No,0
-G7,NIL,0,No,Luxury,No,No,0,No,0
+G7,NIL,0,0.0,Luxury,No,No,0,No,0
 G8,NIL,0,0.0,Luxury,No,No,0,No,0
 101,NIL,0,0.0,Regular,No,No,0,No,0
 102,NIL,0,0.0,Regular,No,No,0,No,0
@@ -23,4 +23,5 @@ G8,NIL,0,0.0,Luxury,No,No,0,No,0
 206,NIL,0,0.0,Premium,No,No,0,No,0
 207,NIL,0,0.0,Luxury,No,No,0,No,0
 208,NIL,0,0.0,Luxury,No,No,0,No,0
+
 
